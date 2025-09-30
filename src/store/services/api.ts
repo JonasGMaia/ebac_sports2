@@ -5,12 +5,13 @@ export const api = createApi({
   reducerPath: 'api',
   baseQuery: fetchBaseQuery({
     baseUrl: 'https://ebac-fake-api.vercel.app/api/'
-  })
-}),
-  endpoint: (builder) => ({
+  }),
+  endpoints: (builder) => ({
     getProdutos: builder.query<Produto[], void>({
-      query: () => 'ebac_sports',
+      query: () => 'ebac_sports'
     })
   })
+})
 
-  export const { useGetProdutosQuery } = api;
+export const { useGetProdutosQuery } = api
+export default api
